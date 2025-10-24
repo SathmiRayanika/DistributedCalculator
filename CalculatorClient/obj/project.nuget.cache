@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "adS3SCO3L74=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Sathmi Rayanika\\Desktop\\DistributedCalculator\\CalculatorClient\\CalculatorClient.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sathmi Rayanika\\.nuget\\packages\\google.protobuf\\3.28.2\\google.protobuf.3.28.2.nupkg.sha512",
+    "C:\\Users\\Sathmi Rayanika\\.nuget\\packages\\grpc.core.api\\2.65.0\\grpc.core.api.2.65.0.nupkg.sha512",
+    "C:\\Users\\Sathmi Rayanika\\.nuget\\packages\\grpc.net.client\\2.65.0\\grpc.net.client.2.65.0.nupkg.sha512",
+    "C:\\Users\\Sathmi Rayanika\\.nuget\\packages\\grpc.net.common\\2.65.0\\grpc.net.common.2.65.0.nupkg.sha512",
+    "C:\\Users\\Sathmi Rayanika\\.nuget\\packages\\grpc.tools\\2.65.0\\grpc.tools.2.65.0.nupkg.sha512",
+    "C:\\Users\\Sathmi Rayanika\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\6.0.0\\microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

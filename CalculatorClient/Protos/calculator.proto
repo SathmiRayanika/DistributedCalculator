@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option csharp_namespace = "CalculatorServer";
+
+service CalculatorService {
+  rpc Square (CalculationRequest) returns (CalculationResponse);
+  rpc Cube (CalculationRequest) returns (CalculationResponse);
+}
+
+message CalculationRequest {
+  int32 number = 1;
+  map<string, int32> vectorClock = 2;
+}
+
+message CalculationResponse {
+  int32 result = 1;
+  map<string, int32> updatedClock = 2;
+  bool isSuccess = 3;
+  string message = 4;
+}
